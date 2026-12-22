@@ -1,3 +1,4 @@
+#### **`THE KUZ NETWORK`**
 
 [![GITHUB - THE KUZ NETWORK ZEITGEIST PRODUCTION](https://img.shields.io/badge/GITHUB-THE%20KUZ%20NETWORK%20ZEITGEIST%20PRODUCTION-FFFFFF?style=flat-square&logo=github&logoColor=white&labelColor=555555)](https://github.com/Kusanagi8200)
 
@@ -35,7 +36,7 @@ The operational application connects a custom web interface to locally hosted la
 
 #### **`2/ MINI-KUZAI - LANGUAGE MODEL DEVELOPMENT`**
 
-Mini-Kuzai is an independent research laboratory for building and understanding a small language model **from scratch**, including Transformer mechanisms, controlled datasets and reproducible evaluation. It has a trained experimental checkpoint of approximately 1.18 million parameters in Phase 03. Further training is frozen, BLIND access is closed, and integration into the operational KUZAI application remains a future milestone.
+Mini-Kuzai is an independent research laboratory for building and understanding a small language model **from scratch**, including Transformer mechanisms, controlled datasets and reproducible evaluation. It has a trained experimental checkpoint of approximately 1.18 million parameters in Phase 03. V86 controlled scientific FINAL is accepted; further training is frozen, BLIND access is closed, and integration into the operational KUZAI application remains a future milestone.
 
 **` Repository --> `** https://github.com/Kusanagi8200/Mini-Kuzai  
 **` Project presentation --> `** https://kuzai.org/index.php?page=mini-kuzai
@@ -49,7 +50,7 @@ KUZAI.ORG is the public presentation layer for the ecosystem. It provides the pr
 
 #### **`4/ KUZAI-AGENTS - CONTROLLED LOCAL AGENT ORCHESTRATION`**
 
-An independent Python framework on FHC2 for local agents, supervised technical audits, GitHub Actions CPU checks and bounded GOGIT report workflows. It uses local llama.cpp inference, persistent SQLite telemetry and explicitly authorized tools. Mini-Kuzai integration is read-only within the accepted scope; automated scientific decisions, unrestricted repository changes and training are not authorized.
+An independent Python framework on FHC2 for local agents, supervised technical audits, GitHub Actions CPU checks and bounded GOGIT report workflows. It uses local llama.cpp inference, persistent SQLite telemetry and explicitly authorized tools. Mini-Kuzai integration is read-only within the accepted scope. STEP 10E passed 18/18 checks ([GOGIT](https://github.com/Kusanagi8200/KUZAI-AGENTS/blob/main/reports/assistant-results/history/KUZAI-AGENTS-10E-CROSS-PROFILE-RUNTIME-001.json)); STEP 11 components and STEP 12 START/FINAL technical runtime gates are qualified ([STEP 12-03E](https://github.com/Kusanagi8200/KUZAI-AGENTS/blob/main/reports/assistant-results/history/KUZAI-AGENTS-12-03E-INTEGRATION-001.json)). INTEGRATION_PASS=1; LINKEDIN_LIVE_HEADER_VERIFIED=0; FULL_AUTOMATIC_CLOSURE=0. No new authorized START/FINAL publication was exercised. Automated scientific decisions, unrestricted repository changes and training are not authorized.
 
 **` Repository --> `** https://github.com/Kusanagi8200/KUZAI-AGENTS
 
@@ -74,11 +75,13 @@ Separate research and engineering environment for assessing from-scratch trainin
 | Project | Role | Documented state |
 | --- | --- | --- |
 | KUZAI-CHAT | Local AI interface and service integration | Beta 1.0.0-beta.1; operational local stack |
-| Mini-Kuzai | Experimental LLM from scratch | Phase 03; existing trained checkpoint; further training frozen |
+| Mini-Kuzai | Experimental LLM from scratch | Phase 03; V86 controlled FINAL PASS; V87 not started |
 | KUZAI.ORG | Public showcase and documentation | Public website and isolated frontend demo |
-| KUZAI-AGENTS | Local agent orchestration | Bounded orchestration and read-only Mini-Kuzai integration accepted |
-| KUZAI-MONITOR | Local telemetry | Live LLM, GPU and system dashboard; additional validation pending |
+| KUZAI-AGENTS | Local agent orchestration | STEP 12 technical integration PASS; full automatic closure unqualified |
+| KUZAI-MONITOR | Local telemetry | Standalone dashboard; agent telemetry verified in KUZAI-AGENTS; repository reconciliation pending |
 | KUZAI-TRAIN | Training strategy and engineering research | STEP 01 closed; STEP 02A PASS; baseline selection pending |
+| Mini-Kuzai_YOUTUBE | Media production | V86 historical FINAL media closure PASS |
+| KUZ-DIN | LinkedIn guarded publication | V86 START delivery and FINAL journal evidence; live header verification unqualified |
 
 **` Long-term direction --> `** build a coherent locally controlled AI ecosystem, with independent operational, research, supervision and public presentation layers. Existing validated functions are distinct from planned integrations.
 
@@ -151,5 +154,13 @@ The KUZAI application is built around a deliberately transparent and replaceable
 #### **`--> AND MORE AS THE PROJECT EVOLVES...`**
 
 ---
+
+#### **`PUBLICATION AND NETWORK MAINTENANCE`**
+
+[Mini-Kuzai_YOUTUBE](https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE) and [KUZ-DIN](https://github.com/Kusanagi8200/KUZ-DIN) are the dedicated downstream publication projects. [Scientific FINAL GOGIT](https://github.com/Kusanagi8200/Mini-Kuzai/blob/main/reports/assistant-results/history/PHASE03-SMOLTALK-V86-CONTROLLED-SCIENTIFIC-FINAL-001.json), [GitHub FINAL](https://github.com/Kusanagi8200/Mini-Kuzai/discussions/45#discussioncomment-20569226), [YouTube FINAL](https://www.youtube.com/shorts/fYm3IFbIbdA), [cross-channel receipt](https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE/blob/main/automation/publication-receipts/V86-final.json), [automatic closure GOGIT](https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE/blob/main/reports/assistant-results/history/V86-FINAL-DEV-FLOW-AUTO-VERIFY-001.json).
+
+The historical V86 FINAL receipt and automatic media closure are verified. The later [STEP 12-03E integration audit](https://github.com/Kusanagi8200/KUZAI-AGENTS/blob/main/reports/assistant-results/history/KUZAI-AGENTS-12-03E-INTEGRATION-001.json) passed technical integration, START/FINAL runtime gates and YouTube live checks; LinkedIn evidence is journal-only, live header verification and full automatic closure remain unqualified. No republication or new START is authorized.
+
+[MAJ-THEKUZNETWORK](MAJ-THEKUZNETWORK.md) defines the nine-repository maintenance scope.
 
 ##### **`THE KUZ NETWORK - KUSANAGI8200 - @2026`**
