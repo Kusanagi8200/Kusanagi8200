@@ -4,7 +4,7 @@
 
 [![SHOWCASE WEBSITE - KUZAI.ORG](https://img.shields.io/badge/SHOWCASE%20WEBSITE-KUZAI.ORG-FFFFFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI.ORG-VS2)&nbsp;[![WEB APPLICATION - KUZAI](https://img.shields.io/badge/WEB%20APPLICATION-KUZAI%20-FFFFFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-CHAT)&nbsp;[![LLM - MINI-KUZAI](https://img.shields.io/badge/LLM-MINI--KUZAI-FFFFFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/Mini-Kuzai)
 
-[![AGENTS - KUZAI-AGENTS](https://img.shields.io/badge/AGENTS-KUZAI--AGENTS-FFFFFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-AGENTS)&nbsp;[![TELEMETRY - KUZAI-MONITOR](https://img.shields.io/badge/TELEMETRY-KUZAI--MONITOR-FFFFFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-MONITOR)&nbsp;[![TRAINING RESEARCH - KUZAI-TRAIN](https://img.shields.io/badge/TRAINING%20RESEARCH-KUZAI--TRAIN-FFFFFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-TRAIN)
+[![AGENTS - KUZAI-AGENTS](https://img.shields.io/badge/AGENTS-KUZAI--AGENTS-FFFFFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-AGENTS)&nbsp;[![TELEMETRY - KUZAI-MONITOR](https://img.shields.io/badge/TELEMETRY-KUZAI--MONITOR-FFFFFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-MONITOR)&nbsp;[![TRAINING RESEARCH - KUZAI-TRAIN](assets/badges/kuzai-train.svg)](https://github.com/Kusanagi8200/KUZAI-TRAIN)
 
 ## **`THE FUTUR WAS YESTERDAY - TODAY IT'S ALREADY TOO LATE`** 
 

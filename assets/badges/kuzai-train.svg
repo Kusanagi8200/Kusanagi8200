@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="211" height="20" role="img" aria-label="TRAINING RESEARCH: KUZAI-TRAIN">
+  <title>TRAINING RESEARCH: KUZAI-TRAIN</title>
+  <rect width="128" height="20" fill="#555555"/>
+  <rect x="128" width="83" height="20" fill="#ffffff"/>
+  <g font-family="Verdana, DejaVu Sans, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="central">
+    <text x="64" y="10" fill="#ffffff">TRAINING RESEARCH</text>
+    <text x="169.5" y="10" fill="#333333">KUZAI-TRAIN</text>
+  </g>
+</svg>
