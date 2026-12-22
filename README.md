@@ -3,6 +3,8 @@
 
 [![SHOWCASE WEBSITE - KUZAI.ORG](https://img.shields.io/badge/SHOWCASE%20WEBSITE-KUZAI.ORG-FFFFFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI.ORG-VS2)&nbsp;[![WEB APPLICATION - KUZAI](https://img.shields.io/badge/WEB%20APPLICATION-KUZAI%20-FFFFFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-CHAT)&nbsp;[![LLM - MINI-KUZAI](https://img.shields.io/badge/LLM-MINI--KUZAI-FFFFFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/Mini-Kuzai)
 
+[![AGENTS - KUZAI-AGENTS](https://img.shields.io/badge/AGENTS-KUZAI--AGENTS-FFFFFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-AGENTS)&nbsp;[![TELEMETRY - KUZAI-MONITOR](https://img.shields.io/badge/TELEMETRY-KUZAI--MONITOR-FFFFFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-MONITOR)&nbsp;[![TRAINING RESEARCH - KUZAI-TRAIN](https://img.shields.io/badge/TRAINING%20RESEARCH-KUZAI--TRAIN-FFFFFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-TRAIN)
+
 ## **`THE FUTUR WAS YESTERDAY - TODAY IT'S ALREADY TOO LATE`** 
 
 ### **`DEDICATED TO RESEARCH IN -->`** 
@@ -10,7 +12,6 @@
 ### **`__//GRAPHISM __//AI-DISCOVERY __//VIDEO/PHOTO`** 
 ### **`__//AND ALL THE FUN AND WEIRD THINGS WE CAN DO WITH A MACHINE AND NETWORK`**
 
-___________________________________________________________________________________________________________________
 
 <picture>
  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/KUZAI-LLM3.png">
@@ -18,13 +19,12 @@ ________________________________________________________________________________
  <img alt="" src="">
 </picture> 
 
-------------------------------------------------------------------------
 
 #### **`KUZAI - A LOCAL AI PROJECT BUILT AROUND FULL-STACK CONTROL`**
 
-KUZAI is an independent AI ecosystem developed within **THE KUZ NETWORK**. Its objective is to understand, build, operate, and progressively control the complete local AI stack --> the Linux infrastructure, web application, inference runtime, search, file processing, speech services, and eventually the language model itself.
+KUZAI is an independent AI ecosystem developed within **THE KUZ NETWORK**. Its objective is to understand, build, operate, and progressively control the complete local AI stack --> the Linux infrastructure, web application, inference runtime, search, file processing, speech services, agent orchestration, telemetry, and the controlled development and training of language models.
 
-The project brings together three complementary components -->
+The ecosystem brings together six complementary projects -->
 
 #### **`1/ KUZAI APPLICATION - LOCAL AI ENVIRONMENT`**
 
@@ -35,7 +35,7 @@ The operational application connects a custom web interface to locally hosted la
 
 #### **`2/ MINI-KUZAI - LANGUAGE MODEL DEVELOPMENT`**
 
-Mini-Kuzai is a separate laboratory for building and understanding a small language model **from scratch**, including its Transformer mechanisms and the preparation of controlled training and evaluation data. Its work explores conversational identity, curiosity, reasoning, creativity, uncertainty, and continuity. **Model training and integration into the KUZAI application remain future milestones**, not deployed capabilities.
+Mini-Kuzai is an independent research laboratory for building and understanding a small language model **from scratch**, including Transformer mechanisms, controlled datasets and reproducible evaluation. It has a trained experimental checkpoint of approximately 1.18 million parameters in Phase 03. Further training is frozen, BLIND access is closed, and integration into the operational KUZAI application remains a future milestone.
 
 **` Repository --> `** https://github.com/Kusanagi8200/Mini-Kuzai  
 **` Project presentation --> `** https://kuzai.org/index.php?page=mini-kuzai
@@ -47,7 +47,40 @@ KUZAI.ORG is the public presentation layer for the ecosystem. It provides the pr
 **` Website and White Paper --> `** https://kuzai.org  
 **` Website repository --> `** https://github.com/Kusanagi8200/KUZAI.ORG-VS2
 
-**` Long-term direction --> `** bring the application, the model under development, and the public documentation together in one coherent, independently operated local AI project - without claiming that all components are already integrated.
+#### **`4/ KUZAI-AGENTS - CONTROLLED LOCAL AGENT ORCHESTRATION`**
+
+An independent Python framework on FHC2 for local agents, supervised technical audits, GitHub Actions CPU checks and bounded GOGIT report workflows. It uses local llama.cpp inference, persistent SQLite telemetry and explicitly authorized tools. Mini-Kuzai integration is read-only within the accepted scope; automated scientific decisions, unrestricted repository changes and training are not authorized.
+
+**` Repository --> `** https://github.com/Kusanagi8200/KUZAI-AGENTS
+
+#### **`5/ KUZAI-MONITOR - LOCAL INFRASTRUCTURE TELEMETRY`**
+
+Independent self-hosted dashboard for llama.cpp throughput, request activity, GPU and system metrics. Monitoring complements KUZAI-CHAT and KUZAI-AGENTS; available telemetry and integration coverage depend on validated exporters and collectors. Routine monitoring does not require additional inference requests.
+
+**` Repository --> `** https://github.com/Kusanagi8200/KUZAI-MONITOR
+
+#### **`6/ KUZAI-TRAIN - CONTROLLED LANGUAGE MODEL TRAINING RESEARCH`**
+
+Separate research and engineering environment for assessing from-scratch training, full fine-tuning, LoRA and QLoRA on FHC2. The technical foundation (STEP 01) is closed; STEP 02A passed on GitHub Actions CPU with 45 successful tests across seven parameter-scale estimates. No base model or dataset is selected, no ML runtime is qualified, and no training has started. The project does not inherit Mini-Kuzai checkpoints, datasets or scientific authorization.
+
+**` Repository --> `** https://github.com/Kusanagi8200/KUZAI-TRAIN
+
+**` Strategy study --> `** [STEP 02A](https://github.com/Kusanagi8200/KUZAI-TRAIN/blob/main/docs/steps/STEP-02A-TRAINING-STRATEGY-FEASIBILITY.md)
+
+**` GOGIT report --> `** [STEP 02A PASS](https://github.com/Kusanagi8200/KUZAI-TRAIN/blob/main/reports/assistant-results/history/KUZAI-TRAIN-02A-TRAINING-STRATEGY-STUDY-001.txt)
+
+#### **`ECOSYSTEM STATUS - 2026-12-22`**
+
+| Project | Role | Documented state |
+| --- | --- | --- |
+| KUZAI-CHAT | Local AI interface and service integration | Beta 1.0.0-beta.1; operational local stack |
+| Mini-Kuzai | Experimental LLM from scratch | Phase 03; existing trained checkpoint; further training frozen |
+| KUZAI.ORG | Public showcase and documentation | Public website and isolated frontend demo |
+| KUZAI-AGENTS | Local agent orchestration | Bounded orchestration and read-only Mini-Kuzai integration accepted |
+| KUZAI-MONITOR | Local telemetry | Live LLM, GPU and system dashboard; additional validation pending |
+| KUZAI-TRAIN | Training strategy and engineering research | STEP 01 closed; STEP 02A PASS; baseline selection pending |
+
+**` Long-term direction --> `** build a coherent locally controlled AI ecosystem, with independent operational, research, supervision and public presentation layers. Existing validated functions are distinct from planned integrations.
 
 #### **`THE KUZAI LOCAL AI STACK - MODULAR, SELF-HOSTED AND OPERATOR-CONTROLLED`**
 
@@ -58,15 +91,18 @@ The KUZAI application is built around a deliberately transparent and replaceable
 #### **`3/ PHP`** - Backend logic, request processing and integration with local services.
 #### **`4/ JAVASCRIPT + CUSTOM CSS`** - Interactive browser interface and independently designed visual identity.
 #### **`5/ LLAMA.CPP`** - Local inference engine, with an OpenAI-compatible API and support for interchangeable compatible models.
-#### **`6/ QWEN3-8B Q5_K_M - CURRENT MODEL`** - The present reference language model, **not a fixed dependency**. KUZAI can switch to another compatible locally hosted model whenever operational needs, hardware or experiments require it.
+#### **`6/ QWEN - INTERCHANGEABLE LOCAL MODELS`** - The inference engine is not tied to a single model. KUZAI can switch to compatible locally hosted models according to hardware, operational needs and qualified experiments; runtime telemetry identifies the currently served model.
 #### **`7/ SEARXNG`** - Self-hosted web search supplying optional source context to the local LLM.
 #### **`8/ PIPER TTS`** - Local neural voice synthesis for spoken assistant responses.
 #### **`9/ GIT-RAG`** - Local repository exploration, retrieval and controlled Git workflows.
 #### **`10/ LOCAL FILES + CUSTOM LLM PROFILES`** - File analysis, configurable assistant behavior and operator-managed data.
 
-#### **`NEXT STEP / MINI-KUZAI - THE MODEL DEVELOPMENT LAYER`**
+#### **`11/ KUZAI-AGENTS + KUZAI-MONITOR`** - Supervised orchestration and independent telemetry.
+#### **`12/ GOGIT + GITHUB ACTIONS CPU CI`** - Bounded technical checks, traceable evidence and explicit approval gates.
+#### **`13/ KUZAI-TRAIN`** - Independent training feasibility research; no training execution authorized.
 
-------------------------------------------------------------------------
+#### **`CONTROLLED DEVELOPMENT - MINI-KUZAI + KUZAI-TRAIN`**
+
 #### **`THE KUZ NETWORK LAB`**
 
 <picture>
@@ -75,7 +111,6 @@ The KUZAI application is built around a deliberately transparent and replaceable
  <img alt="" src="">
 </picture> 
 
-------------------------------------------------------------------------
 #### **`KUZAI - CORE CHAT-WEB`**
 
 <picture>
@@ -84,7 +119,6 @@ The KUZAI application is built around a deliberately transparent and replaceable
  <img alt="" src="">
 </picture> 
 
-------------------------------------------------------------------------
 #### **`KUZAI - VOICE SYNTHESIS`**
 
 <picture>
@@ -93,7 +127,6 @@ The KUZAI application is built around a deliberately transparent and replaceable
  <img alt="" src="">
 </picture> 
 
-------------------------------------------------------------------------
 #### **`KUZAI - GIT-RAG SYNOPTIC`**
 
 <picture>
@@ -102,13 +135,12 @@ The KUZAI application is built around a deliberately transparent and replaceable
  <img alt="" src="">
 </picture> 
 
-------------------------------------------------------------------------
 #### **`Mini-KUZAI PROJECT SYNOPTIC`**
 
 #### **`In parallel with this operational stack, Mini-Kuzai is being developed from scratch to explore and progressively master the language-model layer itself.`** 
 #### **`Its longer-term objective is to become a possible additional model in the KUZAI environment, subject to successful training, independent evaluation and runtime integration.`**
 
-#### **`The direction is simple --> keep the entire AI stack understandable, modular and locally controlled - from Linux and the web application to the model architecture and, eventually, its training.`**    
+#### **`The direction is simple --> keep the entire AI stack understandable, modular and locally controlled - from infrastructure and application to model architecture, observability and controlled training research.`**
 
 <picture>
  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/MINI-KUZAI%20Project%20Synoptic%20Dashboard.png">
