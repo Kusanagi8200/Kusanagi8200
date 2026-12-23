@@ -60,17 +60,15 @@ Independent self-hosted dashboard for llama.cpp throughput, request activity, GP
 
 **` Repository --> `** https://github.com/Kusanagi8200/KUZAI-MONITOR
 
-#### **`6/ KUZAI-TRAIN - CONTROLLED LANGUAGE MODEL TRAINING RESEARCH`**
+#### **`6/ KUZAI-TRAIN - MINI-KUZAI TRAINING SUPPORT`**
 
-Separate research and engineering environment for assessing from-scratch training, full fine-tuning, LoRA and QLoRA on FHC2. The technical foundation (STEP 01) is closed; STEP 02A passed on GitHub Actions CPU with 45 successful tests across seven parameter-scale estimates. No base model or dataset is selected, no ML runtime is qualified, and no training has started. The project does not inherit Mini-Kuzai checkpoints, datasets or scientific authorization.
+Dedicated technical support for Mini-Kuzai on FHC2. STEP 05J historical consultation is qualified; STEP 05K telemetry installation is closed with reservations. Mini-Kuzai retains exclusive scientific authority. Live training graphs and exact LLM answer conformity remain unqualified; next-run binding is required. STEP 06, training, BLIND access and V87 remain unauthorized.
 
 **` Repository --> `** https://github.com/Kusanagi8200/KUZAI-TRAIN
 
-**` Strategy study --> `** [STEP 02A](https://github.com/Kusanagi8200/KUZAI-TRAIN/blob/main/docs/steps/STEP-02A-TRAINING-STRATEGY-FEASIBILITY.md)
+**` Technical scope --> `** [KUZAI-TRAIN documentation](https://github.com/Kusanagi8200/KUZAI-TRAIN#readme)
 
-**` GOGIT report --> `** [STEP 02A PASS](https://github.com/Kusanagi8200/KUZAI-TRAIN/blob/main/reports/assistant-results/history/KUZAI-TRAIN-02A-TRAINING-STRATEGY-STUDY-001.txt)
-
-#### **`ECOSYSTEM STATUS - 2026-12-22`**
+#### **`ECOSYSTEM STATUS - 2026-12-23`**
 
 | Project | Role | Documented state |
 | --- | --- | --- |
@@ -79,7 +77,7 @@ Separate research and engineering environment for assessing from-scratch trainin
 | KUZAI.ORG | Public showcase and documentation | Public website and isolated frontend demo |
 | KUZAI-AGENTS | Local agent orchestration | STEP 12 technical integration PASS; full automatic closure unqualified |
 | KUZAI-MONITOR | Local telemetry | Standalone dashboard; agent telemetry verified in KUZAI-AGENTS; repository reconciliation pending |
-| KUZAI-TRAIN | Training strategy and engineering research | STEP 01 closed; STEP 02A PASS; baseline selection pending |
+| KUZAI-TRAIN | Mini-Kuzai technical training support | STEP 05J PASS; STEP 05K installed with reservations; STEP 06 unauthorized |
 | Mini-Kuzai_YOUTUBE | Media production | V86 historical FINAL media closure PASS |
 | KUZ-DIN | LinkedIn guarded publication | V86 START delivery and FINAL journal evidence; live header verification unqualified |
 
@@ -102,7 +100,7 @@ The KUZAI application is built around a deliberately transparent and replaceable
 
 #### **`11/ KUZAI-AGENTS + KUZAI-MONITOR`** - Supervised orchestration and independent telemetry.
 #### **`12/ GOGIT + GITHUB ACTIONS CPU CI`** - Bounded technical checks, traceable evidence and explicit approval gates.
-#### **`13/ KUZAI-TRAIN`** - Independent training feasibility research; no training execution authorized.
+#### **`13/ KUZAI-TRAIN`** - Mini-Kuzai technical training support; no training execution authorized.
 
 #### **`CONTROLLED DEVELOPMENT - MINI-KUZAI + KUZAI-TRAIN`**
 
