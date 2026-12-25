@@ -1,4 +1,6 @@
-#### **`THE KUZ NETWORK`**
+#### **`THE KUZ NETWORK - LOCAL AI ECOSYSTEM`**
+
+BUILD LOCAL. KEEP CONTROL. OWN THE STACK.
 
 &nbsp;[![GITHUB - THE KUZ NETWORK ZEITGEIST PRODUCTION](https://img.shields.io/badge/GITHUB-THE%20KUZ%20NETWORK%20ZEITGEIST%20PRODUCTION-FFFFFF?style=flat-square&logo=github&logoColor=white&labelColor=555555)](https://github.com/Kusanagi8200)&nbsp;
 
@@ -9,12 +11,6 @@
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/KUZAI-LLM3.png">
  <img alt="THE KUZ NETWORK illustration" src="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/KUZAI-LLM3.png">
 </picture>
-
----
-
-#### **`THE KUZ NETWORK - LOCAL AI ECOSYSTEM`**
-
-BUILD LOCAL. KEEP CONTROL. OWN THE STACK.
 
 ---
 
