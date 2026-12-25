@@ -26,7 +26,7 @@ KUZAI is an independent, modular AI ecosystem developed within THE KUZ NETWORK, 
 
 Private local chat, file analysis, SearXNG web search, Piper voice synthesis, configurable assistant profiles and Git-RAG workflows. The application uses the shared Extensa inference backend and exposes observed generation throughput. Git-RAG embedding compatibility remains a separate qualification scope.
 
-**KUZAI-CHAT** : https://github.com/Kusanagi8200/KUZAI-CHAT | [Public frontend demo](https://kuzai.org/demo/)
+https://github.com/Kusanagi8200/KUZAI-CHAT | [Public frontend demo](https://kuzai.org/demo/)
 
 ---
 
@@ -34,7 +34,7 @@ Private local chat, file analysis, SearXNG web search, Piper voice synthesis, co
 
 Shared local inference service using Extensa v0.8.2 and Qwen4-35B-A3B NVFP4 MoE, DFlash2 speculative decoding and INT8 KV cache. OpenAI-compatible REST, SSE and tool calling are qualified. The deployed context is 16,384 tokens; 131,072 tokens were experimentally qualified, not enabled in production.
 
-**KUZ-TENSA** : https://github.com/Kusanagi8200/KUZ-TENSA
+https://github.com/Kusanagi8200/KUZ-TENSA
 
 ---
 
@@ -42,7 +42,7 @@ Shared local inference service using Extensa v0.8.2 and Qwen4-35B-A3B NVFP4 MoE,
 
 Independent research into Transformer architecture, controlled datasets, reproducible evaluation and language-model development from scratch. Phase 03 includes an experimental checkpoint of approximately 1.18 million parameters. V86 is closed; V87 has not started. Extensa is an external assistant, not a replacement for the Mini-Kuzai research model.
 
-**Mini-Kuzai** : https://github.com/Kusanagi8200/Mini-Kuzai | [Project presentation](https://kuzai.org/index.php?page=mini-kuzai)
+https://github.com/Kusanagi8200/Mini-Kuzai | [Project presentation](https://kuzai.org/index.php?page=mini-kuzai)
 
 ---
 
@@ -50,7 +50,7 @@ Independent research into Transformer architecture, controlled datasets, reprodu
 
 Python framework for supervised local agents, bounded tool execution, SQLite telemetry and traceable technical workflows. Uses the shared Extensa backend; scientific decisions and training remain under explicit operator control.
 
-**KUZAI-AGENTS** : https://github.com/Kusanagi8200/KUZAI-AGENTS
+https://github.com/Kusanagi8200/KUZAI-AGENTS
 
 ---
 
@@ -58,7 +58,7 @@ Python framework for supervised local agents, bounded tool execution, SQLite tel
 
 Independent PHP dashboard for native Extensa counters, observed processed-token throughput, CUDA health, expert cache, DFlash2, KV cache, GPU and Linux resources, agent and training telemetry. Observed throughput is not isolated decode speed.
 
-**KUZAI-MONITOR** : https://github.com/Kusanagi8200/KUZAI-MONITOR
+https://github.com/Kusanagi8200/KUZAI-MONITOR
 
 ![KUZAI-MONITOR](https://github.com/Kusanagi8200/KUZAI-MONITOR/blob/main/KUZ-MONITOR2.png?raw=true)
 
@@ -68,7 +68,7 @@ Independent PHP dashboard for native Extensa counters, observed processed-token 
 
 Technical support for controlled Mini-Kuzai training, runtime qualification and read-only telemetry. Mini-Kuzai retains scientific authority; no new training is authorized.
 
-**KUZAI-TRAIN** : https://github.com/Kusanagi8200/KUZAI-TRAIN
+https://github.com/Kusanagi8200/KUZAI-TRAIN
 
 ---
 
@@ -76,7 +76,7 @@ Technical support for controlled Mini-Kuzai training, runtime qualification and 
 
 Public project presentation, technical documentation and isolated frontend demonstration. The public demo does not connect to the private inference engine.
 
-[Website](https://kuzai.org/) | **KUZAI.ORG-VS2** : https://github.com/Kusanagi8200/KUZAI.ORG-VS2
+[Website](https://kuzai.org/) | https://github.com/Kusanagi8200/KUZAI.ORG-VS2
 
 ---
 
