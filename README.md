@@ -29,6 +29,10 @@ The operational AI stack brings together the public website, private conversatio
 <details>
 <summary><strong><code>KUZAI.ORG - PUBLIC WEBSITE AND DEMONSTRATION</code></strong></summary>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kusanagi8200/KUZAI.ORG-VS2/main/KUZAI-AI-SITE%20.png" alt="KUZAI.ORG - public website interface" width="100%">
+</p>
+
 The website is the public entry point for the network. Its Apache/PHP application presents the portfolio and provides a browser-based demonstration of the chat interface without exposing the private inference service.
 
 **`KEY FEATURES`**
