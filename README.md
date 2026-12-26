@@ -85,6 +85,10 @@ https://github.com/Kusanagi8200/KUZAI-CHAT
 <details>
 <summary><strong><code>KUZ-TENSA - LOCAL INFERENCE ENGINE</code></strong></summary>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kusanagi8200/KUZ-TENSA/main/KUZ-TENSA.jpeg" alt="KUZ-TENSA - Extensa v0.8.2 and Qwen4-35B-A3B local inference" width="100%">
+</p>
+
 KUZ-TENSA evaluates and operates a shared GPU-accelerated inference backend for the ecosystem. Its architecture targets efficient execution of a mixture-of-experts model on constrained local hardware, with documented runtime qualification and benchmark protocols.
 
 **`KEY FEATURES`**
