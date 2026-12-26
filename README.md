@@ -4,7 +4,11 @@
 
 **`BUILD LOCAL. KEEP CONTROL. OWN THE STACK.`**
 
+<br>
+
 ![THE KUZ NETWORK](KUZAI-LLM3.png)
+
+<br>
 
 ---
 
@@ -29,9 +33,13 @@ The operational AI stack brings together the public website, private conversatio
 <details>
 <summary><strong><code>KUZAI.ORG - PUBLIC WEBSITE AND DEMONSTRATION</code></strong></summary>
 
+<br>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Kusanagi8200/KUZAI.ORG-VS2/main/KUZAI-AI-SITE%20.png" alt="KUZAI.ORG - public website interface" width="100%">
 </p>
+
+<br>
 
 The website is the public entry point for the network. Its Apache/PHP application presents the portfolio and provides a browser-based demonstration of the chat interface without exposing the private inference service.
 
@@ -58,9 +66,13 @@ https://github.com/Kusanagi8200/KUZAI.ORG-VS2
 <details>
 <summary><strong><code>KUZAI-CHAT - LOCAL AI APPLICATION</code></strong></summary>
 
+<br>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Kusanagi8200/KUZAI-CHAT/main/%20KUZAI-CHAT.png" alt="KUZAI-CHAT - local AI application interface" width="100%">
 </p>
+
+<br>
 
 KUZAI-CHAT is the user-facing interface of the local AI environment. It combines conversational inference with optional search, speech and document workflows, keeping the model service separate from the web application.
 
@@ -89,9 +101,13 @@ https://github.com/Kusanagi8200/KUZAI-CHAT
 <details>
 <summary><strong><code>KUZ-TENSA - LOCAL INFERENCE ENGINE</code></strong></summary>
 
+<br>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Kusanagi8200/KUZ-TENSA/main/KUZ-TENSA.jpeg" alt="KUZ-TENSA - Extensa v0.8.2 and Qwen4-35B-A3B local inference" width="100%">
 </p>
+
+<br>
 
 KUZ-TENSA evaluates and operates a shared GPU-accelerated inference backend for the ecosystem. Its architecture targets efficient execution of a mixture-of-experts model on constrained local hardware, with documented runtime qualification and benchmark protocols.
 
@@ -119,9 +135,13 @@ https://github.com/Kusanagi8200/KUZ-TENSA
 <details>
 <summary><strong><code>KUZAI-AGENTS - LOCAL AGENT ORCHESTRATION</code></strong></summary>
 
+<br>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Kusanagi8200/KUZAI-AGENTS/main/KUZ-AGENTS.png" alt="KUZAI-AGENTS - local agent orchestration architecture" width="100%">
 </p>
+
+<br>
 
 The agent framework separates model-generated proposals from authorized technical actions. It provides supervised workflows for repository and operational tasks while retaining explicit boundaries around execution and research decisions.
 
@@ -162,9 +182,11 @@ The monitoring application provides an independent view of the local runtime and
 
 Independent PHP dashboard for native Extensa counters, observed processed-token throughput, CUDA health, expert cache, DFlash2, KV cache, GPU and Linux resources, agent and training telemetry. Observed throughput is not isolated decode speed.
 
-
+<br>
 
 ![KUZAI-MONITOR](https://github.com/Kusanagi8200/KUZAI-MONITOR/blob/main/KUZ-MONITOR2.png?raw=true)
+
+<br>
 
 **`GITHUB REPOSITORY`**
 
@@ -198,7 +220,11 @@ Mini-Kuzai investigates the complete language-model development lifecycle, from 
 Independent research into Transformer architecture, controlled datasets, reproducible evaluation and language-model development from scratch. Phase 03 includes an experimental checkpoint of approximately 1.18 million parameters. V86 is closed; V87 has not started. Extensa is an external assistant, not a replacement for the Mini-Kuzai research model.
 [Project presentation](https://kuzai.org/index.php?page=mini-kuzai)
 
+<br>
+
 ![Mini-Kuzai project](https://raw.githubusercontent.com/Kusanagi8200/Mini-Kuzai/main/Mini-Kuzai-Project.png)
+
+<br>
 
 **`GITHUB REPOSITORY`**
 
@@ -290,9 +316,13 @@ https://github.com/Kusanagi8200/KUZ-DIN
 <details>
 <summary><strong><code>KUZ-TERMUX-RESULTS - MOBILE LAB</code></strong></summary>
 
+<br>
+
 <p align="center">
   <img src="https://github.com/Kusanagi8200/KUZ-TERMUX-RESULTS/blob/main/KUZ-RESULTS.png?raw=true" alt="KUZ-TERMUX-RESULTS - mobile diagnostics and controlled archival" width="100%">
 </p>
+
+<br>
 
 *Illustration hosted in the private project repository; authorized access may be required.*
 
@@ -381,11 +411,15 @@ Intel Core i9-13900H, 32 GB RAM, NVIDIA RTX 5060 Laptop GPU with 8 GB VRAM. The 
 
 The laboratory is the physical environment supporting local inference, application services, experiments and technical supervision.
 
+<br>
+
 <picture>
  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/1782812943291.png">
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/1782812943291.png">
  <img alt="THE KUZ NETWORK illustration" src="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/1782812943291.png">
 </picture>
+
+<br>
 
 </details>
 
@@ -396,11 +430,15 @@ The laboratory is the physical environment supporting local inference, applicati
 
 This diagram documents the relationship between the browser interface, application layer and supporting AI services.
 
+<br>
+
 <picture>
  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Kusanagi8200/KUZAI-CHAT/blob/main/02-KUZAI-CHAT-SYNOPTIC.png">
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/Kusanagi8200/KUZAI-CHAT/blob/main/02-KUZAI-CHAT-SYNOPTIC.png">
  <img alt="THE KUZ NETWORK illustration" src="https://github.com/Kusanagi8200/KUZAI-CHAT/blob/main/02-KUZAI-CHAT-SYNOPTIC.png">
 </picture>
+
+<br>
 
 </details>
 
@@ -411,11 +449,15 @@ This diagram documents the relationship between the browser interface, applicati
 
 The speech synthesis workflow converts assistant text into audio using local Piper TTS.
 
+<br>
+
 <picture>
  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Kusanagi8200/KUZAI-CHAT/blob/main/KUZAI-SYNOPTIC2.png">
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/Kusanagi8200/KUZAI-CHAT/blob/main/KUZAI-SYNOPTIC2.png">
  <img alt="THE KUZ NETWORK illustration" src="https://github.com/Kusanagi8200/KUZAI-CHAT/blob/main/KUZAI-SYNOPTIC2.png">
 </picture>
+
+<br>
 
 </details>
 
@@ -426,11 +468,15 @@ The speech synthesis workflow converts assistant text into audio using local Pip
 
 Repository retrieval supplies relevant technical context to the assistant. Embedding compatibility with the current inference backend remains a separate qualification scope.
 
+<br>
+
 <picture>
  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Kusanagi8200/KUZAI-CHAT/blob/main/01-KUZAI-SYNOPTIC-GIT-RAG.png">
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/Kusanagi8200/KUZAI-CHAT/blob/main/01-KUZAI-SYNOPTIC-GIT-RAG.png">
  <img alt="THE KUZ NETWORK illustration" src="https://github.com/Kusanagi8200/KUZAI-CHAT/blob/main/01-KUZAI-SYNOPTIC-GIT-RAG.png">
 </picture>
+
+<br>
 
 </details>
 
@@ -441,7 +487,11 @@ Repository retrieval supplies relevant technical context to the assistant. Embed
 
 The longer-term objective is to become a possible additional model in the KUZAI environment, subject to successful training, independent evaluation and runtime integration.
 
+<br>
+
 ![Mini-Kuzai research synoptic](MINI-KUZAI%20Project%20Synoptic%20Dashboard.png)
+
+<br>
 
 </details>
 
