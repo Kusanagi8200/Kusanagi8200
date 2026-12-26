@@ -58,6 +58,10 @@ https://github.com/Kusanagi8200/KUZAI.ORG-VS2
 <details>
 <summary><strong><code>KUZAI-CHAT - LOCAL AI APPLICATION</code></strong></summary>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kusanagi8200/KUZAI-CHAT/main/%20KUZAI-CHAT.png" alt="KUZAI-CHAT - local AI application interface" width="100%">
+</p>
+
 KUZAI-CHAT is the user-facing interface of the local AI environment. It combines conversational inference with optional search, speech and document workflows, keeping the model service separate from the web application.
 
 **`KEY FEATURES`**
