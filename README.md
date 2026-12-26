@@ -423,7 +423,7 @@ Intel Core i9-13900H, 32 GB RAM, NVIDIA RTX 5060 Laptop GPU with 8 GB VRAM. The 
 ---
 
 <details>
-<summary><strong><code>KUZAI - CORE CHAT-WEB</code></strong></summary>
+<summary><strong><code>KUZAI-CHAT - CORE WEB ARCHITECTURE DIAGRAM</code></strong></summary>
 
 <br>
 
@@ -444,7 +444,7 @@ This diagram documents the relationship between the browser interface, applicati
 ---
 
 <details>
-<summary><strong><code>KUZAI - VOICE SYNTHESIS</code></strong></summary>
+<summary><strong><code>KUZAI - VOICE SYNTHESIS WORKFLOW DIAGRAM</code></strong></summary>
 
 <br>
 
@@ -465,7 +465,7 @@ The speech synthesis workflow converts assistant text into audio using local Pip
 ---
 
 <details>
-<summary><strong><code>KUZAI - GIT-RAG SYNOPTIC</code></strong></summary>
+<summary><strong><code>KUZAI - GIT-RAG ARCHITECTURE DIAGRAM</code></strong></summary>
 
 <br>
 
@@ -486,7 +486,7 @@ Repository retrieval supplies relevant technical context to the assistant. Embed
 ---
 
 <details>
-<summary><strong><code>MINI-KUZAI - RESEARCH SYNOPTIC</code></strong></summary>
+<summary><strong><code>MINI-KUZAI - RESEARCH ARCHITECTURE DIAGRAM</code></strong></summary>
 
 <br>
 
