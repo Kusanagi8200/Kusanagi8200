@@ -168,6 +168,8 @@ https://github.com/Kusanagi8200/KUZAI-AGENTS
 <details>
 <summary><strong><code>KUZAI-MONITOR - LIVE TELEMETRY</code></strong></summary>
 
+<br>
+
 The monitoring application provides an independent view of the local runtime and host resources. Its purpose is to make inference behavior and resource consumption observable without treating aggregate processed-token counters as isolated decode benchmarks.
 
 **`KEY FEATURES`**
@@ -205,6 +207,8 @@ This research branch explores language-model construction from first principles,
 <details>
 <summary><strong><code>MINI-KUZAI - LLM FROM SCRATCH</code></strong></summary>
 
+<br>
+
 Mini-Kuzai investigates the complete language-model development lifecycle, from architecture and data preparation to training and independent evaluation. Versioned experiments and explicit gates distinguish research evidence from operational claims.
 
 **`KEY FEATURES`**
@@ -237,6 +241,8 @@ https://github.com/Kusanagi8200/Mini-Kuzai
 <details>
 <summary><strong><code>KUZAI-TRAIN - TRAINING RESEARCH INFRASTRUCTURE</code></strong></summary>
 
+<br>
+
 This project provides the engineering layer around Mini-Kuzai experiments. It qualifies the local compute environment and exposes training-related status while leaving scientific decisions and execution authorization with Mini-Kuzai.
 
 **`KEY FEATURES`**
@@ -267,6 +273,8 @@ Complementary projects extend the ecosystem into media production, controlled ex
 <details>
 <summary><strong><code>MINI-KUZAI_YOUTUBE - MEDIA AUTOMATION</code></strong></summary>
 
+<br>
+
 The media pipeline converts validated development reports into branded vertical videos. It separates content preparation, rendering and publication so that technical progress can be communicated without bypassing publication controls.
 
 **`KEY FEATURES`**
@@ -291,6 +299,8 @@ https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE
 
 <details>
 <summary><strong><code>KUZ-DIN - LINKEDIN INTEGRATION</code></strong></summary>
+
+<br>
 
 KUZ-DIN is a dedicated integration node for controlled LinkedIn data exchange and publication workflows. It bridges selected network content and external communication while keeping credentials and private data outside the public profile.
 
@@ -350,6 +360,8 @@ https://github.com/Kusanagi8200/KUZ-TERMUX-RESULTS
 <details>
 <summary><strong><code>KUZCOIN - CRYPTO LAB</code></strong></summary>
 
+<br>
+
 KUZCOIN is a separate blockchain experimentation project. It explores the lifecycle of an ERC-20 test token and the interaction between EVM-compatible wallets and a test network, independently of the AI inference stack.
 
 **`KEY FEATURES`**
@@ -380,6 +392,8 @@ The infrastructure combines a locally hosted inference and research environment 
 <details>
 <summary><strong><code>LOCAL AI STACK</code></strong></summary>
 
+<br>
+
 | Layer | Technology |
 | --- | --- |
 | Host and supervision | Linux, systemd |
@@ -400,6 +414,8 @@ The infrastructure combines a locally hosted inference and research environment 
 <details>
 <summary><strong><code>REFERENCE HARDWARE</code></strong></summary>
 
+<br>
+
 Intel Core i9-13900H, 32 GB RAM, NVIDIA RTX 5060 Laptop GPU with 8 GB VRAM. The shared inference service is hosted locally on FHC2.
 
 </details>
@@ -408,6 +424,8 @@ Intel Core i9-13900H, 32 GB RAM, NVIDIA RTX 5060 Laptop GPU with 8 GB VRAM. The 
 
 <details>
 <summary><strong><code>THE KUZ NETWORK LAB</code></strong></summary>
+
+<br>
 
 The laboratory is the physical environment supporting local inference, application services, experiments and technical supervision.
 
@@ -428,6 +446,8 @@ The laboratory is the physical environment supporting local inference, applicati
 <details>
 <summary><strong><code>KUZAI - CORE CHAT-WEB</code></strong></summary>
 
+<br>
+
 This diagram documents the relationship between the browser interface, application layer and supporting AI services.
 
 <br>
@@ -446,6 +466,8 @@ This diagram documents the relationship between the browser interface, applicati
 
 <details>
 <summary><strong><code>KUZAI - VOICE SYNTHESIS</code></strong></summary>
+
+<br>
 
 The speech synthesis workflow converts assistant text into audio using local Piper TTS.
 
@@ -466,6 +488,8 @@ The speech synthesis workflow converts assistant text into audio using local Pip
 <details>
 <summary><strong><code>KUZAI - GIT-RAG SYNOPTIC</code></strong></summary>
 
+<br>
+
 Repository retrieval supplies relevant technical context to the assistant. Embedding compatibility with the current inference backend remains a separate qualification scope.
 
 <br>
@@ -485,6 +509,8 @@ Repository retrieval supplies relevant technical context to the assistant. Embed
 <details>
 <summary><strong><code>MINI-KUZAI - RESEARCH SYNOPTIC</code></strong></summary>
 
+<br>
+
 The longer-term objective is to become a possible additional model in the KUZAI environment, subject to successful training, independent evaluation and runtime integration.
 
 <br>
@@ -499,6 +525,8 @@ The longer-term objective is to become a possible additional model in the KUZAI 
 
 <details>
 <summary><strong><code>TECHNICAL MAINTENANCE</code></strong></summary>
+
+<br>
 
 [MAJ-THEKUZNETWORK](MAJ-THEKUZNETWORK.md) documents technical maintenance.
 
