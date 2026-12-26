@@ -115,6 +115,10 @@ https://github.com/Kusanagi8200/KUZ-TENSA
 <details>
 <summary><strong><code>KUZAI-AGENTS - LOCAL AGENT ORCHESTRATION</code></strong></summary>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kusanagi8200/KUZAI-AGENTS/main/KUZ-AGENTS.png" alt="KUZAI-AGENTS - local agent orchestration architecture" width="100%">
+</p>
+
 The agent framework separates model-generated proposals from authorized technical actions. It provides supervised workflows for repository and operational tasks while retaining explicit boundaries around execution and research decisions.
 
 **`KEY FEATURES`**
