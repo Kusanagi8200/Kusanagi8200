@@ -423,27 +423,6 @@ Intel Core i9-13900H, 32 GB RAM, NVIDIA RTX 5060 Laptop GPU with 8 GB VRAM. The 
 ---
 
 <details>
-<summary><strong><code>THE KUZ NETWORK LAB</code></strong></summary>
-
-<br>
-
-The laboratory is the physical environment supporting local inference, application services, experiments and technical supervision.
-
-<br>
-
-<picture>
- <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/1782812943291.png">
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/1782812943291.png">
- <img alt="THE KUZ NETWORK illustration" src="https://github.com/Kusanagi8200/Kusanagi8200/blob/main/1782812943291.png">
-</picture>
-
-<br>
-
-</details>
-
----
-
-<details>
 <summary><strong><code>KUZAI - CORE CHAT-WEB</code></strong></summary>
 
 <br>
