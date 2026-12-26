@@ -290,6 +290,12 @@ https://github.com/Kusanagi8200/KUZ-DIN
 <details>
 <summary><strong><code>KUZ-TERMUX-RESULTS - MOBILE LAB</code></strong></summary>
 
+<p align="center">
+  <img src="https://github.com/Kusanagi8200/KUZ-TERMUX-RESULTS/blob/main/KUZ-RESULTS.png?raw=true" alt="KUZ-TERMUX-RESULTS - mobile diagnostics and controlled archival" width="100%">
+</p>
+
+*Illustration hosted in the private project repository; authorized access may be required.*
+
 This mobile laboratory provides a traceable channel for collecting command outputs from Android devices using Termux. It supports technical diagnostics and archival workflows without making raw device information public.
 
 **`KEY FEATURES`**
