@@ -14,13 +14,13 @@ THE KUZ NETWORK is an independent, modular AI ecosystem covering Linux infrastru
 
 ---
 
-## **`PROJECT NAVIGATION`**
+### **`PROJECT NAVIGATION`**
 
 Explore the three project families below. The badges provide direct repository access; expand each project for technical context and documentation. Private repositories require GitHub authorization.
 
 ---
 
-## **`KUZAI ECOSYSTEM`**
+### **`KUZAI ECOSYSTEM`**
 
 [![KUZAI.ORG-VS2](https://img.shields.io/badge/WEBSITE-KUZAI.ORG--VS2-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI.ORG-VS2) [![KUZAI-CHAT](https://img.shields.io/badge/APPLICATION-KUZAI--CHAT-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-CHAT) [![KUZ-TENSA](https://img.shields.io/badge/INFERENCE-KUZ--TENSA-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZ-TENSA) [![KUZAI-AGENTS](https://img.shields.io/badge/AGENTS-KUZAI--AGENTS-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-AGENTS) [![KUZAI-MONITOR](https://img.shields.io/badge/TELEMETRY-KUZAI--MONITOR-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-MONITOR)
 
@@ -158,7 +158,7 @@ https://github.com/Kusanagi8200/KUZAI-MONITOR
 
 ---
 
-## **`LLM RESEARCH & DEVELOPMENT`**
+### **`LLM RESEARCH & DEVELOPMENT`**
 
 [![Mini-Kuzai](https://img.shields.io/badge/RESEARCH-MINI--KUZAI-CB9BFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/Mini-Kuzai) [![KUZAI-TRAIN](https://img.shields.io/badge/TRAINING-KUZAI--TRAIN-CB9BFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-TRAIN)
 
@@ -216,7 +216,7 @@ https://github.com/Kusanagi8200/KUZAI-TRAIN
 
 ---
 
-## **`CONNECTED SERVICES & EXPERIMENTAL LABS`**
+### **`CONNECTED SERVICES & EXPERIMENTAL LABS`**
 
 [![Mini-Kuzai_YOUTUBE](https://img.shields.io/badge/MEDIA-MINI--KUZAI_YOUTUBE-64D8E8?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE) [![KUZ-DIN](https://img.shields.io/badge/LINKEDIN-KUZ--DIN-64D8E8?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZ-DIN) [![KUZ-TERMUX-RESULTS](https://img.shields.io/badge/ANDROID-KUZ--TERMUX--RESULTS-64D8E8?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZ-TERMUX-RESULTS) [![KUZCOIN](https://img.shields.io/badge/CRYPTO%20LAB-KUZCOIN-64D8E8?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZCOIN)
 
@@ -319,7 +319,7 @@ https://github.com/Kusanagi8200/KUZCOIN
 
 ---
 
-## **`INFRASTRUCTURE & ARCHITECTURE`**
+### **`INFRASTRUCTURE & ARCHITECTURE`**
 
 ![LINUX](https://img.shields.io/badge/LINUX-555555?style=flat-square) ![SYSTEMD](https://img.shields.io/badge/SYSTEMD-555555?style=flat-square) ![APACHE2](https://img.shields.io/badge/APACHE2-555555?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-555555?style=flat-square) ![PYTHON](https://img.shields.io/badge/PYTHON-555555?style=flat-square) ![CUDA](https://img.shields.io/badge/CUDA-555555?style=flat-square) ![EXTENSA](https://img.shields.io/badge/EXTENSA-555555?style=flat-square) ![GIT](https://img.shields.io/badge/GIT-555555?style=flat-square)
 
