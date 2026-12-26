@@ -6,7 +6,7 @@
 
 <br>
 
-![THE KUZ NETWORK](KUZAI-LLM3.png)
+![THE KUZ NETWORK](THEKUZNETWORK-SETUP.jpg)
 
 <br>
 
