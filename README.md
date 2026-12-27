@@ -19,15 +19,15 @@
 
 ---
 
-THE KUZ NETWORK is an independent, modular AI ecosystem covering Linux infrastructure, local inference, web applications, search, speech synthesis, repository retrieval, agent orchestration, telemetry and controlled language-model research.
+THE KUZ NETWORK IS AN INDEPENDENT, MODULAR AI ECOSYSTEM COVERING LINUX INFRASTRUCTURE, LOCAL INFERENCE, WEB APPLICATIONS, SEARCH, SPEECH SYNTHESIS, REPOSITORY RETRIEVAL, AGENT ORCHESTRATION, TELEMETRY AND CONTROLLED LANGUAGE-MODEL RESEARCH.
 
-[Official website](https://kuzai.org/) | [Public frontend demonstration](https://kuzai.org/demo/)
+[OFFICIAL WEBSITE](https://kuzai.org/) | [PUBLIC FRONTEND DEMONSTRATION](https://kuzai.org/demo/)
 
 ---
 
 ### **`PROJECT NAVIGATION`**
 
-Explore the three project families below. The badges provide direct repository access; expand each project for technical context and documentation. Private repositories require GitHub authorization.
+EXPLORE THE THREE PROJECT FAMILIES BELOW. THE BADGES PROVIDE DIRECT REPOSITORY ACCESS; EXPAND EACH PROJECT FOR TECHNICAL CONTEXT AND DOCUMENTATION. PRIVATE REPOSITORIES REQUIRE GITHUB AUTHORIZATION.
 
 ---
 
@@ -35,7 +35,7 @@ Explore the three project families below. The badges provide direct repository a
 
 [![KUZAI.ORG-VS2](https://img.shields.io/badge/WEBSITE-KUZAI.ORG--VS2-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI.ORG-VS2) [![KUZAI-CHAT](https://img.shields.io/badge/APPLICATION-KUZAI--CHAT-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-CHAT) [![KUZ-TENSA](https://img.shields.io/badge/INFERENCE-KUZ--TENSA-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZ-TENSA) [![KUZAI-AGENTS](https://img.shields.io/badge/AGENTS-KUZAI--AGENTS-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-AGENTS) [![KUZAI-MONITOR](https://img.shields.io/badge/TELEMETRY-KUZAI--MONITOR-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-MONITOR)
 
-The operational AI stack brings together the public website, private conversational interface, shared inference engine, supervised agents and live monitoring. Each component has a distinct responsibility and can evolve independently while retaining local operator control.
+THE OPERATIONAL AI STACK BRINGS TOGETHER THE PUBLIC WEBSITE, PRIVATE CONVERSATIONAL INTERFACE, SHARED INFERENCE ENGINE, SUPERVISED AGENTS AND LIVE MONITORING. EACH COMPONENT HAS A DISTINCT RESPONSIBILITY AND CAN EVOLVE INDEPENDENTLY WHILE RETAINING LOCAL OPERATOR CONTROL.
 
 <details>
 <summary><strong><code>KUZAI.ORG - PUBLIC WEBSITE AND DEMONSTRATION</code></strong></summary>
@@ -48,19 +48,19 @@ The operational AI stack brings together the public website, private conversatio
 
 <br>
 
-The website is the public entry point for the network. Its Apache/PHP application presents the portfolio and provides a browser-based demonstration of the chat interface without exposing the private inference service.
+THE WEBSITE IS THE PUBLIC ENTRY POINT FOR THE NETWORK. ITS APACHE/PHP APPLICATION PRESENTS THE PORTFOLIO AND PROVIDES A BROWSER-BASED DEMONSTRATION OF THE CHAT INTERFACE WITHOUT EXPOSING THE PRIVATE INFERENCE SERVICE.
 
 **`KEY FEATURES`**
 
-- Project presentation and technical documentation
-- HTML/CSS/JavaScript and PHP frontend
-- isolated public demonstration
+- PROJECT PRESENTATION AND TECHNICAL DOCUMENTATION
+- HTML/CSS/JAVASCRIPT AND PHP FRONTEND
+- ISOLATED PUBLIC DEMONSTRATION
 
 **`PROJECT CONTEXT`**
 
-Public project presentation, technical documentation and isolated frontend demonstration. The public demo does not connect to the private inference engine.
+PUBLIC PROJECT PRESENTATION, TECHNICAL DOCUMENTATION AND ISOLATED FRONTEND DEMONSTRATION. THE PUBLIC DEMO DOES NOT CONNECT TO THE PRIVATE INFERENCE ENGINE.
 
-[Website](https://kuzai.org/)
+[WEBSITE](https://kuzai.org/)
 
 **`GITHUB REPOSITORY`**
 
@@ -81,21 +81,21 @@ https://github.com/Kusanagi8200/KUZAI.ORG-VS2
 
 <br>
 
-KUZAI-CHAT is the user-facing interface of the local AI environment. It combines conversational inference with optional search, speech and document workflows, keeping the model service separate from the web application.
+KUZAI-CHAT IS THE USER-FACING INTERFACE OF THE LOCAL AI ENVIRONMENT. IT COMBINES CONVERSATIONAL INFERENCE WITH OPTIONAL SEARCH, SPEECH AND DOCUMENT WORKFLOWS, KEEPING THE MODEL SERVICE SEPARATE FROM THE WEB APPLICATION.
 
 **`KEY FEATURES`**
 
-- Configurable assistant profiles and system prompts
-- streamed chat responses
-- document upload and analysis
-- SearXNG search
-- Piper text-to-speech
-- repository retrieval workflows
+- CONFIGURABLE ASSISTANT PROFILES AND SYSTEM PROMPTS
+- STREAMED CHAT RESPONSES
+- DOCUMENT UPLOAD AND ANALYSIS
+- SEARXNG SEARCH
+- PIPER TEXT-TO-SPEECH
+- REPOSITORY RETRIEVAL WORKFLOWS
 
 **`PROJECT CONTEXT`**
 
-Private local chat, file analysis, SearXNG web search, Piper voice synthesis, configurable assistant profiles and Git-RAG workflows. The application uses the shared Extensa inference backend and exposes observed generation throughput. Git-RAG embedding compatibility remains a separate qualification scope.
-[Public frontend demo](https://kuzai.org/demo/)
+PRIVATE LOCAL CHAT, FILE ANALYSIS, SEARXNG WEB SEARCH, PIPER VOICE SYNTHESIS, CONFIGURABLE ASSISTANT PROFILES AND GIT-RAG WORKFLOWS. THE APPLICATION USES THE SHARED EXTENSA INFERENCE BACKEND AND EXPOSES OBSERVED GENERATION THROUGHPUT. GIT-RAG EMBEDDING COMPATIBILITY REMAINS A SEPARATE QUALIFICATION SCOPE.
+[PUBLIC FRONTEND DEMO](https://kuzai.org/demo/)
 
 **`GITHUB REPOSITORY`**
 
@@ -116,20 +116,20 @@ https://github.com/Kusanagi8200/KUZAI-CHAT
 
 <br>
 
-KUZ-TENSA evaluates and operates a shared GPU-accelerated inference backend for the ecosystem. Its architecture targets efficient execution of a mixture-of-experts model on constrained local hardware, with documented runtime qualification and benchmark protocols.
+KUZ-TENSA EVALUATES AND OPERATES A SHARED GPU-ACCELERATED INFERENCE BACKEND FOR THE ECOSYSTEM. ITS ARCHITECTURE TARGETS EFFICIENT EXECUTION OF A MIXTURE-OF-EXPERTS MODEL ON CONSTRAINED LOCAL HARDWARE, WITH DOCUMENTED RUNTIME QUALIFICATION AND BENCHMARK PROTOCOLS.
 
 **`KEY FEATURES`**
 
-- Extensa engine
-- NVFP4 model execution
-- DFlash2 speculative decoding
-- INT8 KV cache
-- OpenAI-compatible API and streaming
-- reproducible performance qualification
+- EXTENSA ENGINE
+- NVFP4 MODEL EXECUTION
+- DFLASH2 SPECULATIVE DECODING
+- INT8 KV CACHE
+- OPENAI-COMPATIBLE API AND STREAMING
+- REPRODUCIBLE PERFORMANCE QUALIFICATION
 
 **`PROJECT CONTEXT`**
 
-Shared local inference service using Extensa v0.8.2 and Qwen4-35B-A3B NVFP4 MoE, DFlash2 speculative decoding and INT8 KV cache. OpenAI-compatible REST, SSE and tool calling are qualified. The deployed context is 16,384 tokens; 131,072 tokens were experimentally qualified, not enabled in production.
+SHARED LOCAL INFERENCE SERVICE USING EXTENSA V0.8.2 AND QWEN4-35B-A3B NVFP4 MOE, DFLASH2 SPECULATIVE DECODING AND INT8 KV CACHE. OPENAI-COMPATIBLE REST, SSE AND TOOL CALLING ARE QUALIFIED. THE DEPLOYED CONTEXT IS 16,384 TOKENS; 131,072 TOKENS WERE EXPERIMENTALLY QUALIFIED, NOT ENABLED IN PRODUCTION.
 
 **`GITHUB REPOSITORY`**
 
@@ -150,19 +150,19 @@ https://github.com/Kusanagi8200/KUZ-TENSA
 
 <br>
 
-The agent framework separates model-generated proposals from authorized technical actions. It provides supervised workflows for repository and operational tasks while retaining explicit boundaries around execution and research decisions.
+THE AGENT FRAMEWORK SEPARATES MODEL-GENERATED PROPOSALS FROM AUTHORIZED TECHNICAL ACTIONS. IT PROVIDES SUPERVISED WORKFLOWS FOR REPOSITORY AND OPERATIONAL TASKS WHILE RETAINING EXPLICIT BOUNDARIES AROUND EXECUTION AND RESEARCH DECISIONS.
 
 **`KEY FEATURES`**
 
-- Python orchestration
-- bounded tools
-- SQLite event telemetry
-- traceable execution
-- operator-controlled authorization
+- PYTHON ORCHESTRATION
+- BOUNDED TOOLS
+- SQLITE EVENT TELEMETRY
+- TRACEABLE EXECUTION
+- OPERATOR-CONTROLLED AUTHORIZATION
 
 **`PROJECT CONTEXT`**
 
-Python framework for supervised local agents, bounded tool execution, SQLite telemetry and traceable technical workflows. Uses the shared Extensa backend; scientific decisions and training remain under explicit operator control.
+PYTHON FRAMEWORK FOR SUPERVISED LOCAL AGENTS, BOUNDED TOOL EXECUTION, SQLITE TELEMETRY AND TRACEABLE TECHNICAL WORKFLOWS. USES THE SHARED EXTENSA BACKEND; SCIENTIFIC DECISIONS AND TRAINING REMAIN UNDER EXPLICIT OPERATOR CONTROL.
 
 **`GITHUB REPOSITORY`**
 
@@ -177,19 +177,19 @@ https://github.com/Kusanagi8200/KUZAI-AGENTS
 
 <br>
 
-The monitoring application provides an independent view of the local runtime and host resources. Its purpose is to make inference behavior and resource consumption observable without treating aggregate processed-token counters as isolated decode benchmarks.
+THE MONITORING APPLICATION PROVIDES AN INDEPENDENT VIEW OF THE LOCAL RUNTIME AND HOST RESOURCES. ITS PURPOSE IS TO MAKE INFERENCE BEHAVIOR AND RESOURCE CONSUMPTION OBSERVABLE WITHOUT TREATING AGGREGATE PROCESSED-TOKEN COUNTERS AS ISOLATED DECODE BENCHMARKS.
 
 **`KEY FEATURES`**
 
-- PHP dashboard
-- GPU and CUDA health
-- inference counters
-- expert and KV cache telemetry
-- agent and training status
+- PHP DASHBOARD
+- GPU AND CUDA HEALTH
+- INFERENCE COUNTERS
+- EXPERT AND KV CACHE TELEMETRY
+- AGENT AND TRAINING STATUS
 
 **`PROJECT CONTEXT`**
 
-Independent PHP dashboard for native Extensa counters, observed processed-token throughput, CUDA health, expert cache, DFlash2, KV cache, GPU and Linux resources, agent and training telemetry. Observed throughput is not isolated decode speed.
+INDEPENDENT PHP DASHBOARD FOR NATIVE EXTENSA COUNTERS, OBSERVED PROCESSED-TOKEN THROUGHPUT, CUDA HEALTH, EXPERT CACHE, DFLASH2, KV CACHE, GPU AND LINUX RESOURCES, AGENT AND TRAINING TELEMETRY. OBSERVED THROUGHPUT IS NOT ISOLATED DECODE SPEED.
 
 <br>
 
@@ -209,27 +209,27 @@ https://github.com/Kusanagi8200/KUZAI-MONITOR
 
 [![Mini-Kuzai](https://img.shields.io/badge/RESEARCH-MINI--KUZAI-CB9BFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/Mini-Kuzai) [![KUZAI-TRAIN](https://img.shields.io/badge/TRAINING-KUZAI--TRAIN-CB9BFF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-TRAIN)
 
-This research branch explores language-model construction from first principles, with controlled datasets, reproducible evaluation and dedicated training infrastructure. It is distinct from the operational Qwen inference stack: external models can assist research but do not replace scientific validation.
+THIS RESEARCH BRANCH EXPLORES LANGUAGE-MODEL CONSTRUCTION FROM FIRST PRINCIPLES, WITH CONTROLLED DATASETS, REPRODUCIBLE EVALUATION AND DEDICATED TRAINING INFRASTRUCTURE. IT IS DISTINCT FROM THE OPERATIONAL QWEN INFERENCE STACK: EXTERNAL MODELS CAN ASSIST RESEARCH BUT DO NOT REPLACE SCIENTIFIC VALIDATION.
 
 <details>
 <summary><strong><code>MINI-KUZAI - LLM FROM SCRATCH</code></strong></summary>
 
 <br>
 
-Mini-Kuzai investigates the complete language-model development lifecycle, from architecture and data preparation to training and independent evaluation. Versioned experiments and explicit gates distinguish research evidence from operational claims.
+MINI-KUZAI INVESTIGATES THE COMPLETE LANGUAGE-MODEL DEVELOPMENT LIFECYCLE, FROM ARCHITECTURE AND DATA PREPARATION TO TRAINING AND INDEPENDENT EVALUATION. VERSIONED EXPERIMENTS AND EXPLICIT GATES DISTINGUISH RESEARCH EVIDENCE FROM OPERATIONAL CLAIMS.
 
 **`KEY FEATURES`**
 
-- Transformer architecture
-- Python and PyTorch
-- controlled dataset partitions
-- experimental checkpoints
-- reproducible evaluation and versioned research documentation
+- TRANSFORMER ARCHITECTURE
+- PYTHON AND PYTORCH
+- CONTROLLED DATASET PARTITIONS
+- EXPERIMENTAL CHECKPOINTS
+- REPRODUCIBLE EVALUATION AND VERSIONED RESEARCH DOCUMENTATION
 
 **`PROJECT CONTEXT`**
 
-Independent research into Transformer architecture, controlled datasets, reproducible evaluation and language-model development from scratch. Phase 03 includes an experimental checkpoint of approximately 1.18 million parameters. V86 is closed; V87 has not started. Extensa is an external assistant, not a replacement for the Mini-Kuzai research model.
-[Project presentation](https://kuzai.org/index.php?page=mini-kuzai)
+INDEPENDENT RESEARCH INTO TRANSFORMER ARCHITECTURE, CONTROLLED DATASETS, REPRODUCIBLE EVALUATION AND LANGUAGE-MODEL DEVELOPMENT FROM SCRATCH. PHASE 03 INCLUDES AN EXPERIMENTAL CHECKPOINT OF APPROXIMATELY 1.18 MILLION PARAMETERS. V86 IS CLOSED; V87 HAS NOT STARTED. EXTENSA IS AN EXTERNAL ASSISTANT, NOT A REPLACEMENT FOR THE MINI-KUZAI RESEARCH MODEL.
+[PROJECT PRESENTATION](https://kuzai.org/index.php?page=mini-kuzai)
 
 <br>
 
@@ -250,18 +250,18 @@ https://github.com/Kusanagi8200/Mini-Kuzai
 
 <br>
 
-This project provides the engineering layer around Mini-Kuzai experiments. It qualifies the local compute environment and exposes training-related status while leaving scientific decisions and execution authorization with Mini-Kuzai.
+THIS PROJECT PROVIDES THE ENGINEERING LAYER AROUND MINI-KUZAI EXPERIMENTS. IT QUALIFIES THE LOCAL COMPUTE ENVIRONMENT AND EXPOSES TRAINING-RELATED STATUS WHILE LEAVING SCIENTIFIC DECISIONS AND EXECUTION AUTHORIZATION WITH MINI-KUZAI.
 
 **`KEY FEATURES`**
 
-- CUDA and PyTorch runtime qualification
-- controlled training preflight
-- status interfaces and read-only telemetry
-- explicit execution guards
+- CUDA AND PYTORCH RUNTIME QUALIFICATION
+- CONTROLLED TRAINING PREFLIGHT
+- STATUS INTERFACES AND READ-ONLY TELEMETRY
+- EXPLICIT EXECUTION GUARDS
 
 **`PROJECT CONTEXT`**
 
-Technical support for controlled Mini-Kuzai training, runtime qualification and read-only telemetry. Mini-Kuzai retains scientific authority; no new training is authorized.
+TECHNICAL SUPPORT FOR CONTROLLED MINI-KUZAI TRAINING, RUNTIME QUALIFICATION AND READ-ONLY TELEMETRY. MINI-KUZAI RETAINS SCIENTIFIC AUTHORITY; NO NEW TRAINING IS AUTHORIZED.
 
 **`GITHUB REPOSITORY`**
 
@@ -275,26 +275,26 @@ https://github.com/Kusanagi8200/KUZAI-TRAIN
 
 [![Mini-Kuzai_YOUTUBE](https://img.shields.io/badge/MEDIA-MINI--KUZAI_YOUTUBE-64D8E8?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE) [![KUZ-DIN](https://img.shields.io/badge/LINKEDIN-KUZ--DIN-64D8E8?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZ-DIN) [![KUZ-TERMUX-RESULTS](https://img.shields.io/badge/ANDROID-KUZ--TERMUX--RESULTS-64D8E8?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZ-TERMUX-RESULTS) [![KUZCOIN](https://img.shields.io/badge/CRYPTO%20LAB-KUZCOIN-64D8E8?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZCOIN)
 
-Complementary projects extend the ecosystem into media production, controlled external publication, mobile experimentation and blockchain research. These are separate functional domains rather than mandatory dependencies of the local AI runtime.
+COMPLEMENTARY PROJECTS EXTEND THE ECOSYSTEM INTO MEDIA PRODUCTION, CONTROLLED EXTERNAL PUBLICATION, MOBILE EXPERIMENTATION AND BLOCKCHAIN RESEARCH. THESE ARE SEPARATE FUNCTIONAL DOMAINS RATHER THAN MANDATORY DEPENDENCIES OF THE LOCAL AI RUNTIME.
 
 <details>
 <summary><strong><code>MINI-KUZAI_YOUTUBE - MEDIA AUTOMATION</code></strong></summary>
 
 <br>
 
-The media pipeline converts validated development reports into branded vertical videos. It separates content preparation, rendering and publication so that technical progress can be communicated without bypassing publication controls.
+THE MEDIA PIPELINE CONVERTS VALIDATED DEVELOPMENT REPORTS INTO BRANDED VERTICAL VIDEOS. IT SEPARATES CONTENT PREPARATION, RENDERING AND PUBLICATION SO THAT TECHNICAL PROGRESS CAN BE COMMUNICATED WITHOUT BYPASSING PUBLICATION CONTROLS.
 
 **`KEY FEATURES`**
 
-- Script and narration preparation
-- Piper speech synthesis
-- vertical video rendering
-- consistent branding
-- controlled YouTube publication
+- SCRIPT AND NARRATION PREPARATION
+- PIPER SPEECH SYNTHESIS
+- VERTICAL VIDEO RENDERING
+- CONSISTENT BRANDING
+- CONTROLLED YOUTUBE PUBLICATION
 
 **`PROJECT CONTEXT`**
 
-Automated short-form video production from validated Mini-Kuzai development information, with Piper narration, background music and controlled publication.
+AUTOMATED SHORT-FORM VIDEO PRODUCTION FROM VALIDATED MINI-KUZAI DEVELOPMENT INFORMATION, WITH PIPER NARRATION, BACKGROUND MUSIC AND CONTROLLED PUBLICATION.
 
 **`GITHUB REPOSITORY`**
 
@@ -309,18 +309,18 @@ https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE
 
 <br>
 
-KUZ-DIN is a dedicated integration node for controlled LinkedIn data exchange and publication workflows. It bridges selected network content and external communication while keeping credentials and private data outside the public profile.
+KUZ-DIN IS A DEDICATED INTEGRATION NODE FOR CONTROLLED LINKEDIN DATA EXCHANGE AND PUBLICATION WORKFLOWS. IT BRIDGES SELECTED NETWORK CONTENT AND EXTERNAL COMMUNICATION WHILE KEEPING CREDENTIALS AND PRIVATE DATA OUTSIDE THE PUBLIC PROFILE.
 
 **`KEY FEATURES`**
 
-- Data integration
-- controlled exports and publication
-- Python service architecture
-- restricted repository access
+- DATA INTEGRATION
+- CONTROLLED EXPORTS AND PUBLICATION
+- PYTHON SERVICE ARCHITECTURE
+- RESTRICTED REPOSITORY ACCESS
 
 **`PROJECT CONTEXT`**
 
-Private component for controlled LinkedIn data exchange and publication. Repository access is restricted.
+PRIVATE COMPONENT FOR CONTROLLED LINKEDIN DATA EXCHANGE AND PUBLICATION. REPOSITORY ACCESS IS RESTRICTED.
 
 **`GITHUB REPOSITORY`**
 
@@ -341,20 +341,20 @@ https://github.com/Kusanagi8200/KUZ-DIN
 
 <br>
 
-*Illustration hosted in the private project repository; authorized access may be required.*
+*ILLUSTRATION HOSTED IN THE PRIVATE PROJECT REPOSITORY; AUTHORIZED ACCESS MAY BE REQUIRED.*
 
-This mobile laboratory provides a traceable channel for collecting command outputs from Android devices using Termux. It supports technical diagnostics and archival workflows without making raw device information public.
+THIS MOBILE LABORATORY PROVIDES A TRACEABLE CHANNEL FOR COLLECTING COMMAND OUTPUTS FROM ANDROID DEVICES USING TERMUX. IT SUPPORTS TECHNICAL DIAGNOSTICS AND ARCHIVAL WORKFLOWS WITHOUT MAKING RAW DEVICE INFORMATION PUBLIC.
 
 **`KEY FEATURES`**
 
-- Android and Termux
-- Bash command-result capture
-- controlled GitHub archival
-- restricted repository access
+- ANDROID AND TERMUX
+- BASH COMMAND-RESULT CAPTURE
+- CONTROLLED GITHUB ARCHIVAL
+- RESTRICTED REPOSITORY ACCESS
 
 **`PROJECT CONTEXT`**
 
-Private Android and Termux component for controlled capture and archival of command results. Repository access is restricted.
+PRIVATE ANDROID AND TERMUX COMPONENT FOR CONTROLLED CAPTURE AND ARCHIVAL OF COMMAND RESULTS. REPOSITORY ACCESS IS RESTRICTED.
 
 **`GITHUB REPOSITORY`**
 
@@ -369,18 +369,18 @@ https://github.com/Kusanagi8200/KUZ-TERMUX-RESULTS
 
 <br>
 
-KUZCOIN is a separate blockchain experimentation project. It explores the lifecycle of an ERC-20 test token and the interaction between EVM-compatible wallets and a test network, independently of the AI inference stack.
+KUZCOIN IS A SEPARATE BLOCKCHAIN EXPERIMENTATION PROJECT. IT EXPLORES THE LIFECYCLE OF AN ERC-20 TEST TOKEN AND THE INTERACTION BETWEEN EVM-COMPATIBLE WALLETS AND A TEST NETWORK, INDEPENDENTLY OF THE AI INFERENCE STACK.
 
 **`KEY FEATURES`**
 
-- ERC-20 test token
-- Base Sepolia testnet
-- wallet interaction and token transfers
-- experimental documentation
+- ERC-20 TEST TOKEN
+- BASE SEPOLIA TESTNET
+- WALLET INTERACTION AND TOKEN TRANSFERS
+- EXPERIMENTAL DOCUMENTATION
 
 **`PROJECT CONTEXT`**
 
-Experimental ERC-20 test token laboratory on Base Sepolia, focused on blockchain and wallet experimentation.
+EXPERIMENTAL ERC-20 TEST TOKEN LABORATORY ON BASE SEPOLIA, FOCUSED ON BLOCKCHAIN AND WALLET EXPERIMENTATION.
 
 **`GITHUB REPOSITORY`**
 
@@ -396,25 +396,25 @@ https://github.com/Kusanagi8200/KUZCOIN
 ![INFERENCE: EXTENSA v0.8.2](https://img.shields.io/badge/INFERENCE-EXTENSA%20v0.8.2-B42335?style=flat-square&labelColor=333333) ![MODEL: QWEN4-35B-A3B NVFP4](https://img.shields.io/badge/MODEL-QWEN4--35B--A3B%20NVFP4-B42335?style=flat-square&labelColor=333333) ![GPU: NVIDIA RTX 5060 8GB](https://img.shields.io/badge/GPU-NVIDIA%20RTX%205060%208GB-2463A6?style=flat-square&labelColor=333333) ![ACCELERATION: CUDA / DFLASH2](https://img.shields.io/badge/ACCELERATION-CUDA%20%2F%20DFLASH2-2463A6?style=flat-square&labelColor=333333) ![KV CACHE: INT8](https://img.shields.io/badge/KV%20CACHE-INT8-555555?style=flat-square&labelColor=333333)  
 ![SEARCH: SEARXNG](https://img.shields.io/badge/SEARCH-SEARXNG-2463A6?style=flat-square&labelColor=333333) ![VOICE: PIPER TTS](https://img.shields.io/badge/VOICE-PIPER%20TTS-2463A6?style=flat-square&labelColor=333333) ![RETRIEVAL: GIT-RAG](https://img.shields.io/badge/RETRIEVAL-GIT--RAG-555555?style=flat-square&labelColor=333333) ![RESEARCH: PYTORCH](https://img.shields.io/badge/RESEARCH-PYTORCH-B42335?style=flat-square&labelColor=333333) ![VERSION CONTROL: GIT](https://img.shields.io/badge/VERSION%20CONTROL-GIT-FFFFFF?style=flat-square&labelColor=333333&color=FFFFFF) ![CI / REPORTING: GITHUB ACTIONS / GOGIT](https://img.shields.io/badge/CI%20%2F%20REPORTING-GITHUB%20ACTIONS%20%2F%20GOGIT-FFFFFF?style=flat-square&labelColor=333333&color=FFFFFF)
 
-The infrastructure combines a locally hosted inference and research environment with a public web presence. The following sections document the technology stack, reference hardware, application flows and maintenance practices. Historical diagrams may reflect earlier architecture revisions.
+THE INFRASTRUCTURE COMBINES A LOCALLY HOSTED INFERENCE AND RESEARCH ENVIRONMENT WITH A PUBLIC WEB PRESENCE. THE FOLLOWING SECTIONS DOCUMENT THE TECHNOLOGY STACK, REFERENCE HARDWARE, APPLICATION FLOWS AND MAINTENANCE PRACTICES. HISTORICAL DIAGRAMS MAY REFLECT EARLIER ARCHITECTURE REVISIONS.
 
 <details>
 <summary><strong><code>LOCAL AI STACK</code></strong></summary>
 
 <br>
 
-| Layer | Technology |
+| LAYER | TECHNOLOGY |
 | --- | --- |
-| Host and supervision | Linux, systemd |
-| Web application | Apache2, PHP, JavaScript, CSS |
-| Inference | Extensa v0.8.2, Qwen4-35B-A3B NVFP4 |
-| Acceleration | CUDA, DFlash2, INT8 KV cache |
-| Search and speech | SearXNG, Piper TTS |
-| Retrieval | Git-RAG |
-| Orchestration | Python, KUZAI-AGENTS, SQLite |
-| Observability | KUZAI-MONITOR |
-| Research | Mini-Kuzai, KUZAI-TRAIN, PyTorch |
-| Technical workflows | GitHub Actions, GOGIT |
+| HOST AND SUPERVISION | LINUX, SYSTEMD |
+| WEB APPLICATION | APACHE2, PHP, JAVASCRIPT, CSS |
+| INFERENCE | EXTENSA V0.8.2, QWEN4-35B-A3B NVFP4 |
+| ACCELERATION | CUDA, DFLASH2, INT8 KV CACHE |
+| SEARCH AND SPEECH | SEARXNG, PIPER TTS |
+| RETRIEVAL | GIT-RAG |
+| ORCHESTRATION | PYTHON, KUZAI-AGENTS, SQLITE |
+| OBSERVABILITY | KUZAI-MONITOR |
+| RESEARCH | MINI-KUZAI, KUZAI-TRAIN, PYTORCH |
+| TECHNICAL WORKFLOWS | GITHUB ACTIONS, GOGIT |
 
 </details>
 
@@ -425,7 +425,7 @@ The infrastructure combines a locally hosted inference and research environment 
 
 <br>
 
-Intel Core i9-13900H, 32 GB RAM, NVIDIA RTX 5060 Laptop GPU with 8 GB VRAM. The shared inference service is hosted locally on FHC2.
+INTEL CORE I9-13900H, 32 GB RAM, NVIDIA RTX 5060 LAPTOP GPU WITH 8 GB VRAM. THE SHARED INFERENCE SERVICE IS HOSTED LOCALLY ON FHC2.
 
 </details>
 
@@ -436,7 +436,7 @@ Intel Core i9-13900H, 32 GB RAM, NVIDIA RTX 5060 Laptop GPU with 8 GB VRAM. The 
 
 <br>
 
-This diagram documents the relationship between the browser interface, application layer and supporting AI services.
+THIS DIAGRAM DOCUMENTS THE RELATIONSHIP BETWEEN THE BROWSER INTERFACE, APPLICATION LAYER AND SUPPORTING AI SERVICES.
 
 <br>
 
@@ -457,7 +457,7 @@ This diagram documents the relationship between the browser interface, applicati
 
 <br>
 
-The speech synthesis workflow converts assistant text into audio using local Piper TTS.
+THE SPEECH SYNTHESIS WORKFLOW CONVERTS ASSISTANT TEXT INTO AUDIO USING LOCAL PIPER TTS.
 
 <br>
 
@@ -478,7 +478,7 @@ The speech synthesis workflow converts assistant text into audio using local Pip
 
 <br>
 
-Repository retrieval supplies relevant technical context to the assistant. Embedding compatibility with the current inference backend remains a separate qualification scope.
+REPOSITORY RETRIEVAL SUPPLIES RELEVANT TECHNICAL CONTEXT TO THE ASSISTANT. EMBEDDING COMPATIBILITY WITH THE CURRENT INFERENCE BACKEND REMAINS A SEPARATE QUALIFICATION SCOPE.
 
 <br>
 
@@ -499,7 +499,7 @@ Repository retrieval supplies relevant technical context to the assistant. Embed
 
 <br>
 
-The longer-term objective is to become a possible additional model in the KUZAI environment, subject to successful training, independent evaluation and runtime integration.
+THE LONGER-TERM OBJECTIVE IS TO BECOME A POSSIBLE ADDITIONAL MODEL IN THE KUZAI ENVIRONMENT, SUBJECT TO SUCCESSFUL TRAINING, INDEPENDENT EVALUATION AND RUNTIME INTEGRATION.
 
 <br>
 
@@ -516,7 +516,7 @@ The longer-term objective is to become a possible additional model in the KUZAI 
 
 <br>
 
-[MAJ-THEKUZNETWORK](MAJ-THEKUZNETWORK.md) documents technical maintenance.
+[MAJ-THEKUZNETWORK](MAJ-THEKUZNETWORK.md) DOCUMENTS TECHNICAL MAINTENANCE.
 
 </details>
 
