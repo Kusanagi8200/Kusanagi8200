@@ -1,6 +1,5 @@
 ### **`THE KUZ NETWORK - LOCAL AI ECOSYSTEM`**
-
-![THE KUZ NETWORK](https://img.shields.io/badge/GitHub-THE%20KUZ%20NETWORK%20ZEITGEIST%20PRODUCTION-FFFFFF?style=for-the-badge&logo=github&logoColor=white&labelColor=808080)
+![THE KUZ NETWORK](https://img.shields.io/badge/GitHub-THE%20KUZ%20NETWORK%20ZEITGEIST%20PRODUCTION-FFFFFF?style=flat-square&logo=github&logoColor=white&labelColor=808080)
 ### **`BUILD LOCAL. KEEP CONTROL. OWN THE STACK.`**
 ---
 
