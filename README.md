@@ -17,8 +17,6 @@
 
 ![THE KUZ NETWORK](THEKUZNETWORK-SETUP.jpg)
 
-<br>
-
 ---
 
 THE KUZ NETWORK is an independent, modular AI ecosystem covering Linux infrastructure, local inference, web applications, search, speech synthesis, repository retrieval, agent orchestration, telemetry and controlled language-model research.
