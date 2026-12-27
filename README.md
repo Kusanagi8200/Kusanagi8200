@@ -1,8 +1,18 @@
-# **`THE KUZ NETWORK - LOCAL AI ECOSYSTEM`**
+### **`THE KUZ NETWORK - LOCAL AI ECOSYSTEM`**
 
-[![GITHUB](https://img.shields.io/badge/GITHUB-THE%20KUZ%20NETWORK-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Kusanagi8200/Kusanagi8200) [![WEBSITE](https://img.shields.io/badge/WEBSITE-KUZAI.ORG-FFFFFF?style=flat-square&labelColor=555555)](https://kuzai.org/) ![LOCAL AI](https://img.shields.io/badge/LOCAL%20AI-555555?style=flat-square) ![LINUX](https://img.shields.io/badge/LINUX-555555?style=flat-square) ![CUDA](https://img.shields.io/badge/CUDA-555555?style=flat-square)
+![THE KUZ NETWORK](https://img.shields.io/badge/GitHub-THE%20KUZ%20NETWORK%20ZEITGEIST%20PRODUCTION-FFFFFF?style=for-the-badge&logo=github&logoColor=white&labelColor=808080)
+### **`BUILD LOCAL. KEEP CONTROL. OWN THE STACK.`**
+---
 
-**`BUILD LOCAL. KEEP CONTROL. OWN THE STACK.`**
+### **`THE FUTURE WAS YESTERDAY - TODAY IT'S ALREADY TOO LATE`**
+
+### **`DEDICATED TO RESEARCH IN -->`**
+
+### **`__//LINUX SYS-ADMIN __//BASH-PHP-APP-DEV __//LOCAL LLM __//WEB DESIGN`**
+
+### **`__//GRAPHISM __//AI-DISCOVERY __//VIDEO/PHOTO`**
+
+### **`__//AND ALL THE FUN AND WEIRD THINGS WE CAN DO WITH A MACHINE AND NETWORK`**
 
 <br>
 
