@@ -23,7 +23,7 @@ THE KUZ NETWORK IS AN INDEPENDENT, MODULAR AI ECOSYSTEM COVERING LINUX INFRASTRU
 
 [OFFICIAL WEBSITE](https://kuzai.org/) | [PUBLIC FRONTEND DEMONSTRATION](https://kuzai.org/demo/)
 
----
+<img src="assets/badges/section-divider-cyan.svg" alt="" width="100%" height="6">
 
 <!-- LIVE-ROADMAP-START -->
 ### **`LIVE ROADMAP`**
@@ -96,13 +96,13 @@ PARTIAL INT. --> PARTIAL INTEGRATION | PARTIAL QUAL. --> PARTIAL QUALIFICATION
 </details>
 <!-- LIVE-ROADMAP-END -->
 
----
+<img src="assets/badges/section-divider-cyan.svg" alt="" width="100%" height="6">
 
 ### **`PROJECT NAVIGATION`**
 
 EXPLORE THE THREE PROJECT FAMILIES BELOW. THE BADGES PROVIDE DIRECT REPOSITORY ACCESS; EXPAND EACH PROJECT FOR TECHNICAL CONTEXT AND DOCUMENTATION. PRIVATE REPOSITORIES REQUIRE GITHUB AUTHORIZATION.
 
----
+<img src="assets/badges/section-divider-cyan.svg" alt="" width="100%" height="6">
 
 ### **`KUZAI ECOSYSTEM`**
 
@@ -307,7 +307,7 @@ https://github.com/Kusanagi8200/KUZ-AUDIT
 
 </details>
 
----
+<img src="assets/badges/section-divider-cyan.svg" alt="" width="100%" height="6">
 
 ### **`LLM RESEARCH & DEVELOPMENT`**
 
@@ -373,7 +373,7 @@ https://github.com/Kusanagi8200/KUZAI-TRAIN
 
 </details>
 
----
+<img src="assets/badges/section-divider-cyan.svg" alt="" width="100%" height="6">
 
 ### **`CONNECTED SERVICES & EXPERIMENTAL LABS`**
 
@@ -492,7 +492,7 @@ https://github.com/Kusanagi8200/KUZCOIN
 
 </details>
 
----
+<img src="assets/badges/section-divider-cyan.svg" alt="" width="100%" height="6">
 
 ### **`INFRASTRUCTURE & ARCHITECTURE`**
 
