@@ -98,12 +98,6 @@ PARTIAL INT. --> PARTIAL INTEGRATION | PARTIAL QUAL. --> PARTIAL QUALIFICATION
 
 <img src="assets/badges/section-divider-cyan.svg" alt="" width="100%" height="6">
 
-### **`PROJECT NAVIGATION`**
-
-EXPLORE THE THREE PROJECT FAMILIES BELOW. THE BADGES PROVIDE DIRECT REPOSITORY ACCESS; EXPAND EACH PROJECT FOR TECHNICAL CONTEXT AND DOCUMENTATION. PRIVATE REPOSITORIES REQUIRE GITHUB AUTHORIZATION.
-
-<img src="assets/badges/section-divider-cyan.svg" alt="" width="100%" height="6">
-
 ### **`KUZAI ECOSYSTEM`**
 
 [![KUZAI.ORG-VS2](https://img.shields.io/badge/WEBSITE-KUZAI.ORG--VS2-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI.ORG-VS2) [![KUZAI-CHAT](https://img.shields.io/badge/APPLICATION-KUZAI--CHAT-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-CHAT) [![KUZ-TENSA](https://img.shields.io/badge/INFERENCE-KUZ--TENSA-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZ-TENSA) [![KUZAI-AGENTS](https://img.shields.io/badge/AGENTS-KUZAI--AGENTS-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-AGENTS) [![KUZAI-MONITOR](https://img.shields.io/badge/TELEMETRY-KUZAI--MONITOR-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZAI-MONITOR) [![KUZ-AUDIT](https://img.shields.io/badge/CODE%20AUDIT-KUZ--AUDIT-79B8FF?style=flat-square&labelColor=555555)](https://github.com/Kusanagi8200/KUZ-AUDIT)
