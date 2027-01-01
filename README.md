@@ -141,8 +141,6 @@ https://github.com/Kusanagi8200/KUZAI.ORG-VS2
 
 </details>
 
----
-
 <details>
 <summary><strong><code>KUZAI-CHAT - LOCAL AI APPLICATION</code></strong></summary>
 
@@ -176,8 +174,6 @@ https://github.com/Kusanagi8200/KUZAI-CHAT
 
 </details>
 
----
-
 <details>
 <summary><strong><code>KUZ-TENSA - LOCAL INFERENCE ENGINE</code></strong></summary>
 
@@ -210,8 +206,6 @@ https://github.com/Kusanagi8200/KUZ-TENSA
 
 </details>
 
----
-
 <details>
 <summary><strong><code>KUZAI-AGENTS - LOCAL AGENT ORCHESTRATION</code></strong></summary>
 
@@ -243,8 +237,6 @@ https://github.com/Kusanagi8200/KUZAI-AGENTS
 
 </details>
 
----
-
 <details>
 <summary><strong><code>KUZAI-MONITOR - LIVE TELEMETRY</code></strong></summary>
 
@@ -275,8 +267,6 @@ INDEPENDENT PHP DASHBOARD FOR NATIVE EXTENSA COUNTERS, OBSERVED PROCESSED-TOKEN 
 https://github.com/Kusanagi8200/KUZAI-MONITOR
 
 </details>
-
----
 
 <details>
 <summary><strong><code>KUZ-AUDIT - LOCAL AI CODE AUDIT</code></strong></summary>
@@ -347,8 +337,6 @@ https://github.com/Kusanagi8200/Mini-Kuzai
 
 </details>
 
----
-
 <details>
 <summary><strong><code>KUZAI-TRAIN - TRAINING RESEARCH INFRASTRUCTURE</code></strong></summary>
 
@@ -406,8 +394,6 @@ https://github.com/Kusanagi8200/Mini-Kuzai_YOUTUBE
 
 </details>
 
----
-
 <details>
 <summary><strong><code>KUZ-DIN - LINKEDIN INTEGRATION</code></strong></summary>
 
@@ -431,8 +417,6 @@ PRIVATE COMPONENT FOR CONTROLLED LINKEDIN DATA EXCHANGE AND PUBLICATION. REPOSIT
 https://github.com/Kusanagi8200/KUZ-DIN
 
 </details>
-
----
 
 <details>
 <summary><strong><code>KUZ-TERMUX-RESULTS - MOBILE LAB</code></strong></summary>
@@ -465,8 +449,6 @@ PRIVATE ANDROID AND TERMUX COMPONENT FOR CONTROLLED CAPTURE AND ARCHIVAL OF COMM
 https://github.com/Kusanagi8200/KUZ-TERMUX-RESULTS
 
 </details>
-
----
 
 <details>
 <summary><strong><code>KUZCOIN - CRYPTO LAB</code></strong></summary>
@@ -525,8 +507,6 @@ THE INFRASTRUCTURE COMBINES A LOCALLY HOSTED INFERENCE AND RESEARCH ENVIRONMENT 
 
 </details>
 
----
-
 <details>
 <summary><strong><code>REFERENCE HARDWARE</code></strong></summary>
 
@@ -535,8 +515,6 @@ THE INFRASTRUCTURE COMBINES A LOCALLY HOSTED INFERENCE AND RESEARCH ENVIRONMENT 
 INTEL CORE I9-13900H, 32 GB RAM, NVIDIA RTX 5060 LAPTOP GPU WITH 8 GB VRAM. THE SHARED INFERENCE SERVICE IS HOSTED LOCALLY ON FHC2.
 
 </details>
-
----
 
 <details>
 <summary><strong><code>KUZAI-CHAT - CORE WEB ARCHITECTURE DIAGRAM</code></strong></summary>
@@ -557,8 +535,6 @@ THIS DIAGRAM DOCUMENTS THE RELATIONSHIP BETWEEN THE BROWSER INTERFACE, APPLICATI
 
 </details>
 
----
-
 <details>
 <summary><strong><code>KUZAI - VOICE SYNTHESIS WORKFLOW DIAGRAM</code></strong></summary>
 
@@ -577,8 +553,6 @@ THE SPEECH SYNTHESIS WORKFLOW CONVERTS ASSISTANT TEXT INTO AUDIO USING LOCAL PIP
 <br>
 
 </details>
-
----
 
 <details>
 <summary><strong><code>KUZAI - GIT-RAG ARCHITECTURE DIAGRAM</code></strong></summary>
@@ -599,8 +573,6 @@ REPOSITORY RETRIEVAL SUPPLIES RELEVANT TECHNICAL CONTEXT TO THE ASSISTANT. EMBED
 
 </details>
 
----
-
 <details>
 <summary><strong><code>MINI-KUZAI - RESEARCH ARCHITECTURE DIAGRAM</code></strong></summary>
 
@@ -615,8 +587,6 @@ THE LONGER-TERM OBJECTIVE IS TO BECOME A POSSIBLE ADDITIONAL MODEL IN THE KUZAI 
 <br>
 
 </details>
-
----
 
 <details>
 <summary><strong><code>TECHNICAL MAINTENANCE</code></strong></summary>
